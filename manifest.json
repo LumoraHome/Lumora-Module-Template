@@ -90,7 +90,7 @@
                 }
             ]
         },
-        
+        {
             "version": "0.0.5",
             "changelog": "Added ui content",
             "source_url": "https://github.com/LumoraHome/Lumora-Module-Template/tree/v0.0.5",
