@@ -89,6 +89,26 @@
                     "sha256": "f7fc9a1b3bbfa96916e52f7674a93dab29f95f6f4a661b4aa8cfda5596ff1f52"
                 }
             ]
+        },
+        
+            "version": "0.0.5",
+            "changelog": "Added ui content",
+            "source_url": "https://github.com/LumoraHome/Lumora-Module-Template/tree/v0.0.5",
+            "compatibility": {
+                "client_version": ">=0.1.1",
+                "required_capabilities": []
+            },
+            "capabilities": [],
+            "artifacts": [
+                {
+                    "target": {
+                        "os": null,
+                        "architecture": null
+                    },
+                    "url": "https://github.com/LumoraHome/Lumora-Module-Template/releases/download/v0.0.5/module.zip",
+                    "sha256": "3c4f253e60dfafa5773fa6b2ce080cbd3772cc9cd81864e3b427e49fcfa08d44"
+                }
+            ] 
         }
     ]
 }
