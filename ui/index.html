@@ -15,7 +15,19 @@
         <script src="script.js"></script>
     </head>
     <body>
-        <h1>Publisher.Module</h1>
-        <button id="test-button">Test</button>
+        <div id="Back">
+            <button class="border" id="BackButton">
+                <span class="arrow-back-icon"></span>
+            </button>
+            <script>
+                $("#BackButton").on("click", function(){
+                    window.location.replace("/web/")
+                })
+            </script>
+        </div>
+        <div id="Content">
+            <h1>Publisher.Module</h1>
+            <button id="test-button">Test</button>
+        </div>
     </body>
 </html>
